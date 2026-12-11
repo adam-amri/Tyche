@@ -1,1 +1,1 @@
-# Tych-
+# Tyche
